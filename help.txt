@@ -1,0 +1,13 @@
+#Abrir el entorno virtual
+cd C:\Users\TuUsuario
+python -m venv mientornovirtual
+mientornovirtual\Scripts\activate
+
+# Instala FastAPI y Uvicorn (si no lo hiciste antes)-Despues de ejecutar el entorno virtual
+pip install fastapi uvicorn pyodbc
+
+#Instala el modulo de conexion a SQL Server
+pip install pyodbc
+
+#Ejecutar la api
+uvicorn main:app --reload
